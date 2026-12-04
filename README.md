@@ -126,11 +126,23 @@ Information Systems Engineering — In progress.
 QA Functional Testing Training.
 
 
-## GitHub Activity
+
+## Engineering Highlights
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LarryJVargas&theme=github_dark" alt="GitHub Activity" width="100%" />
+  <img src="./assets/engineering-highlights.svg"
+       alt="Engineering highlights: 36 automated backend tests in RetailFlow AI, two deployed applications, release v1.0.0, REST API development and testing. Workflow: Design, Develop, Test, Deploy."
+       width="100%" />
 </div>
+
+My approach combines software development and quality
+assurance throughout the application lifecycle, from
+architecture and implementation to testing, documentation
+and production deployment.
+
+[Explore RetailFlow AI](https://github.com/LarryJVargas/retailflow-ai) ·
+[View release v1.0.0](https://github.com/LarryJVargas/retailflow-ai/releases/tag/v1.0.0)
+
 
 
 ## Let's Connect
