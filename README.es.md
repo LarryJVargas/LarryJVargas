@@ -126,8 +126,6 @@ Ingeniería en Sistemas de Información — En curso.
 
 Formación en QA Functional Testing.
 
-## Actividad en GitHub
-
 
 ## Actividad en GitHub
 
