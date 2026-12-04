@@ -127,11 +127,23 @@ Ingeniería en Sistemas de Información — En curso.
 Formación en QA Functional Testing.
 
 
-## Actividad en GitHub
+
+## Logros de ingeniería
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LarryJVargas&theme=github_dark" alt="Actividad en GitHub" width="100%" />
+  <img src="./assets/engineering-highlights.svg"
+       alt="Logros de ingeniería: 36 pruebas automatizadas de backend en RetailFlow AI, dos aplicaciones desplegadas, release v1.0.0, desarrollo y testing de APIs REST. Flujo de trabajo: diseñar, desarrollar, probar y desplegar."
+       width="100%" />
 </div>
+
+Mi enfoque combina el desarrollo y la calidad de software
+durante todo el ciclo de vida de una aplicación, desde su
+arquitectura e implementación hasta las pruebas,
+documentación y despliegue en producción.
+
+[Explorar RetailFlow AI](https://github.com/LarryJVargas/retailflow-ai) ·
+[Ver release v1.0.0](https://github.com/LarryJVargas/retailflow-ai/releases/tag/v1.0.0)
+
 
 
 ## Contacto
