@@ -1,0 +1,57 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#182640"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#334155" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="350" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="350" rx="14" fill="url(#grid)" opacity="0.45"/>
+
+  <g fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0.4">
+    <path d="M0 65H100L160 125H240"/>
+    <path d="M0 290H100L170 220H230"/>
+    <path d="M1200 65H1100L1040 125H960"/>
+    <path d="M1200 290H1100L1030 220H970"/>
+  </g>
+
+  <g fill="#38BDF8" opacity="0.7">
+    <circle cx="240" cy="125" r="4"/>
+    <circle cx="230" cy="220" r="4"/>
+    <circle cx="960" cy="125" r="4"/>
+    <circle cx="970" cy="220" r="4"/>
+  </g>
+
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="600" y="60" font-size="17" letter-spacing="6" fill="#38BDF8">
+      SOFTWARE ENGINEERING
+    </text>
+
+    <text x="600" y="145" font-size="76" font-weight="700" fill="#E6EDF3">
+      LARRY VARGAS
+    </text>
+
+    <text x="600" y="200" font-size="32" fill="#A5B4FC">
+      Full-Stack Developer &amp; QA
+    </text>
+
+    <text x="600" y="240" font-size="21" fill="#94A3B8">
+      Development · Software Quality · AI Integration
+    </text>
+
+    <rect x="470" y="268" width="260" height="3" rx="1.5" fill="url(#accent)"/>
+
+    <text x="600" y="310" font-size="18" letter-spacing="4" fill="#E6EDF3" font-family="monospace">
+      BUILD. TEST. IMPROVE.
+    </text>
+  </g>
+</svg>
