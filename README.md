@@ -125,8 +125,6 @@ Information Systems Engineering — In progress.
 
 QA Functional Testing Training.
 
-## GitHub Activity
-
 
 ## GitHub Activity
 
