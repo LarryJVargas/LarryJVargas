@@ -128,9 +128,13 @@ Formación en QA Functional Testing.
 
 ## Actividad en GitHub
 
+
+## Actividad en GitHub
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LarryJVargas&show_icons=true&hide_border=true&hide_rank=true&theme=github_dark&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=E6EDF3" alt="Estadísticas de GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LarryJVargas&theme=github_dark" alt="Actividad en GitHub" width="100%" />
 </div>
+
 
 ## Contacto
 
